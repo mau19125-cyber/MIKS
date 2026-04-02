@@ -3,33 +3,64 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Miks - Nuevo Agente de Valorant</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #0f1923;
-            color: white;
-            margin: 0;
-        }
-        header {
-            background-color: #ff4655;
-            padding: 20px;
-            text-align: center;
-        }
-        section {
-            padding: 20px;
-        }
-        h1, h2 {
-            color: #ff4655;
-        }
-        .card {
-            background-color: #1f2a36;
-            padding: 15px;
-            margin: 10px 0;
-            border-radius: 10px;
-        }
-    </style>
+    <title>Miks - Valorant</title>
+
+```
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        color: white;
+
+        /* FONDO GAMING (puedes cambiar la URL) */
+        background: url('https://images.contentstack.io/v3/assets/bltb6530b271fddd0b1/blt6b6d42c9e2d6b3e1/valorant-miks-wallpaper.jpg') no-repeat center center/cover;
+    }
+
+    /* Oscurecer fondo para que el texto se vea bien */
+    body::before {
+        content: "";
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.7);
+        top: 0;
+        left: 0;
+        z-index: -1;
+    }
+
+    header {
+        background: rgba(255, 70, 85, 0.8);
+        padding: 20px;
+        text-align: center;
+    }
+
+    section {
+        padding: 20px;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    h1, h2 {
+        color: #ff4655;
+    }
+
+    .card {
+        background-color: rgba(31, 42, 54, 0.9);
+        padding: 15px;
+        margin: 10px 0;
+        border-radius: 10px;
+    }
+
+    iframe {
+        width: 100%;
+        height: 400px;
+        border-radius: 10px;
+    }
+</style>
+```
+
 </head>
+
 <body>
 
 <header>
@@ -38,11 +69,15 @@
 </header>
 
 <section>
+    <h2>🎥 Tráiler Oficial</h2>
+    <iframe src="https://www.youtube.com/embed/gictwC-KlTk" allowfullscreen></iframe>
+</section>
+
+<section>
     <h2>¿Quién es Miks?</h2>
     <p>
-        Miks es el nuevo agente de Valorant, un controlador originario de Croacia
-        con habilidades basadas en el sonido y la música. Su estilo único combina
-        soporte para el equipo y control del mapa.
+        Miks es el agente número 30 de Valorant, un controlador de Croacia que usa
+        energía sonora para apoyar a su equipo y dominar el mapa.
     </p>
 </section>
 
@@ -52,38 +87,29 @@
 ```
 <div class="card">
     <h3>Armonizar (Q)</h3>
-    <p>Otorga un impulso de combate a un aliado o a sí mismo.</p>
+    <p>Da velocidad de combate a aliados.</p>
 </div>
 
 <div class="card">
     <h3>Pulso-M (C)</h3>
-    <p>Lanza ondas sonoras que pueden curar o aturdir enemigos.</p>
+    <p>Puede curar aliados o aturdir enemigos con ondas sonoras.</p>
 </div>
 
 <div class="card">
     <h3>Forma de Onda (E)</h3>
-    <p>Permite colocar humos a distancia para controlar zonas.</p>
+    <p>Coloca humos estratégicos en el mapa.</p>
 </div>
 
 <div class="card">
-    <h3>Bassquake (X - Definitiva)</h3>
-    <p>Genera una poderosa onda sonora que empuja, ralentiza y ensordece enemigos.</p>
+    <h3>Bassquake (X)</h3>
+    <p>Onda sonora que empuja y debilita enemigos.</p>
 </div>
 ```
 
 </section>
 
-<section>
-    <h2>Datos interesantes</h2>
-    <ul>
-        <li>Fue presentado en el torneo Masters 2026.</li>
-        <li>Su temática gira completamente alrededor de la música.</li>
-        <li>Es uno de los pocos controladores que también puede curar aliados.</li>
-    </ul>
-</section>
-
-<footer style="text-align:center; padding:20px; background:#1f2a36;">
-    <p>Página creada sobre el nuevo agente de Valorant - 2026</p>
+<footer style="text-align:center; padding:20px;">
+    <p>Fan page de Valorant - 2026</p>
 </footer>
 
 </body>
